@@ -1,0 +1,97 @@
+/* Root container */
+.vbox {
+    -fx-background-color: linear-gradient(to bottom, #f9f9f9, #eceff1);
+    -fx-padding: 15;
+    -fx-spacing: 10;
+    -fx-border-color: #dcdcdc;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+/* Title label */
+.label:first-child {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0 0 10 0;
+}
+
+/* GridPane labels */
+.grid-pane .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #37474f;
+    -fx-font-weight: 600;
+}
+
+/* TextFields */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b0bec5;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused {
+    -fx-border-color: #1976d2;
+    -fx-background-color: #e3f2fd;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: linear-gradient(#1976d2, #0d47a1);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 6 12;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0, 2, 2);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(#2196f3, #1565c0);
+}
+
+.button:pressed {
+    -fx-background-color: #0d47a1;
+}
+
+/* Special styling for destructive action */
+.button[text="Delete"] {
+    -fx-background-color: linear-gradient(#e53935, #b71c1c);
+}
+
+.button[text="Delete"]:hover {
+    -fx-background-color: linear-gradient(#ef5350, #c62828);
+}
+
+/* Separator */
+.separator {
+    -fx-background-color: #b0bec5;
+    -fx-padding: 5 0 5 0;
+}
+
+/* Flight list label */
+.label[text="Flight List:"] {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 5 0 5 0;
+}
+
+/* ScrollPane */
+.scroll-pane {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8;
+}
+
+/* Flight list container */
+#flightListContainer {
+    -fx-spacing: 8;
+    -fx-padding: 10;
+}

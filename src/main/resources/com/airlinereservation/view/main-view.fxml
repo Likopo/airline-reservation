@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import java.net.URL?>
+<BorderPane fx:id="mainBorderPane" xmlns:fx="http://javafx.com/fxml/1"
+            xmlns="http://javafx.com/javafx/17"
+            fx:controller="com.airlinereservation.controller.MainViewController">
+
+    <top>
+        <VBox>
+            <MenuBar fx:id="menuBar">
+                <!-- Temporary placeholder menus - will be populated in controller -->
+                <Menu text="File">
+                    <MenuItem text="Placeholder" />
+                </Menu>
+                <Menu text="View">
+                    <MenuItem text="Placeholder" />
+                </Menu>
+                <Menu text="Tools">
+                    <MenuItem text="Placeholder" />
+                </Menu>
+                <Menu text="Help">
+                    <MenuItem text="Placeholder" />
+                </Menu>
+            </MenuBar>
+            <Label text="Airline Reservation System - BIOP2210"
+                   style="-fx-background-color: #34495e; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 5 15; -fx-font-size: 14px;" />
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED" hbarPolicy="NEVER">
+            <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE" minHeight="600">
+                <Tab text="🎫 Reserve Ticket">
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <fx:include source="reservation.fxml" />
+                    </ScrollPane>
+                </Tab>
+                <Tab text="✈️ Flight Details">
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <fx:include source="flight-details.fxml" />
+                    </ScrollPane>
+                </Tab>
+                <Tab text="❌ Cancel Ticket">
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <fx:include source="cancellation.fxml" />
+                    </ScrollPane>
+                </Tab>
+                <Tab text="💰 Fare Calculator">
+                    <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED">
+                        <fx:include source="fare-calculation.fxml" />
+                    </ScrollPane>
+                </Tab>
+            </TabPane>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <Label text="Object Oriented Programming II - Group Project | Faculty of Information and Communication Technology"
+               style="-fx-background-color: #ecf0f1; -fx-padding: 5; -fx-alignment: center; -fx-text-fill: #7f8c8d;" />
+    </bottom>
+
+    <stylesheets>
+        <URL value="@../styles/main-styles.css" />
+    </stylesheets>
+</BorderPane>

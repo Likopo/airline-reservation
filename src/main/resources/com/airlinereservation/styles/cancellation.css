@@ -1,0 +1,74 @@
+/* VBox container styling */
+.vbox {
+    -fx-background-color: #f9f9f9;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+/* Title label */
+.label {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.label:first-child {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Input field */
+#pnrField {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b0bec5;
+    -fx-border-radius: 4;
+    -fx-padding: 5;
+    -fx-font-size: 14px;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: linear-gradient(#4CAF50, #388E3C);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 6 12;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(#66BB6A, #43A047);
+}
+
+.button:pressed {
+    -fx-background-color: #2E7D32;
+}
+
+/* Delete button specifically */
+.button[text="Delete Selected"] {
+    -fx-background-color: linear-gradient(#E53935, #B71C1C);
+}
+
+.button[text="Delete Selected"]:hover {
+    -fx-background-color: linear-gradient(#EF5350, #C62828);
+}
+
+/* Table styling */
+.table-view {
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 5;
+    -fx-background-color: #ffffff;
+    -fx-table-cell-border-color: #eceff1;
+    -fx-padding: 5;
+}
+
+.table-column {
+    -fx-alignment: CENTER;
+    -fx-font-size: 13px;
+}
+
+/* Status label */
+#cancelStatus {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d32f2f; /* red for errors */
+}

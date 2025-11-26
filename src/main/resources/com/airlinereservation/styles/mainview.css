@@ -1,0 +1,74 @@
+/* Root BorderPane */
+.border-pane {
+    -fx-background-color: linear-gradient(to bottom, #f9f9f9, #eceff1);
+    -fx-padding: 0;
+}
+
+/* MenuBar styling */
+.menu-bar {
+    -fx-background-color: linear-gradient(#1976d2, #0d47a1);
+    -fx-border-color: #0d47a1;
+    -fx-border-width: 0 0 2 0;
+}
+
+.menu {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.menu:hover {
+    -fx-background-color: #1565c0;
+}
+
+.menu-item {
+    -fx-font-size: 13px;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 5 15;
+}
+
+.menu-item:hover {
+    -fx-background-color: #e3f2fd;
+}
+
+/* TabPane styling */
+.tab-pane {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 10;
+}
+
+.tab-header-area {
+    -fx-background-color: #f1f1f1;
+    -fx-border-color: #cfd8dc;
+    -fx-border-width: 0 0 1 0;
+}
+
+.tab {
+    -fx-background-color: transparent;
+    -fx-text-fill: #37474f;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15;
+}
+
+.tab:hover {
+    -fx-background-color: #e3f2fd;
+}
+
+.tab:selected {
+    -fx-background-color: #1976d2;
+    -fx-text-fill: white;
+    -fx-background-radius: 6 6 0 0;
+}
+
+/* Content inside tabs */
+.tab-content-area {
+    -fx-background-color: #ffffff;
+    -fx-padding: 15;
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 0 0 6 6;
+    -fx-background-radius: 0 0 6 6;
+}

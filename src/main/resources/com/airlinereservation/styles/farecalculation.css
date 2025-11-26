@@ -1,0 +1,67 @@
+/* Root container */
+.vbox {
+    -fx-background-color: linear-gradient(to bottom, #f9f9f9, #e9ecef);
+    -fx-padding: 20;
+    -fx-spacing: 15;
+    -fx-border-color: #d6d6d6;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+/* Title label */
+.label:first-child {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0 0 10 0;
+}
+
+/* GridPane labels */
+.grid-pane .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #495057;
+    -fx-font-weight: 600;
+}
+
+/* ComboBoxes */
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b0bec5;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 4;
+    -fx-font-size: 13px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #007bff;
+    -fx-background-color: #f1f9ff;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: linear-gradient(#007bff, #0056b3);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 8 16;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0, 2, 2);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(#3399ff, #0069d9);
+}
+
+.button:pressed {
+    -fx-background-color: #004085;
+}
+
+/* Fare result label */
+#fareResultLabel {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #007bff;
+    -fx-padding: 10 0 0 0;
+}

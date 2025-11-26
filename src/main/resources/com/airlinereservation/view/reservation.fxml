@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" style="-fx-padding: 15;" xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.airlinereservation.controller.ReservationController">
+
+    <!-- REMOVE THIS MENUBAR - it's already in main-view.fxml -->
+    <!-- <MenuBar fx:id="menuBar"> -->
+    <!-- Menus will be populated in controller -->
+    <!-- </MenuBar> -->
+
+    <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Airline Reservation System" />
+
+    <!-- Available Flights Section -->
+    <VBox spacing="8">
+        <Label style="-fx-font-size: 14px; -fx-font-weight: bold;" text="Available Flights" />
+        <Pagination fx:id="pagination" prefHeight="150" />
+    </VBox>
+
+    <Separator />
+
+    <!-- Reservation Form -->
+    <Label style="-fx-font-size: 16px; -fx-font-weight: bold;" text="Book a Flight Ticket" />
+
+    <HBox spacing="15" alignment="TOP_LEFT">
+        <!-- Flight Selection -->
+        <VBox spacing="8" prefWidth="280">
+            <Label text="Travel Date:" />
+            <DatePicker fx:id="travelDatePicker" prefWidth="250" />
+
+            <Label text="Flight Route:" />
+            <ComboBox fx:id="routeBox" prefWidth="250" />
+
+            <Label text="Seat Class:" />
+            <ComboBox fx:id="seatClassBox" prefWidth="250" />
+
+            <Label text="Seat Preference:" />
+            <ComboBox fx:id="seatPreferenceBox" prefWidth="250" />
+
+            <VBox spacing="8" style="-fx-padding: 10 0 0 0;">
+                <Button fx:id="reserveButton" onAction="#handleReserve"
+                        text="Search Flights and Reserve"
+                        style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-pref-width: 250;" />
+
+                <Button onAction="#handleCancelReservation" text="Cancel Reservation"
+                        style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-pref-width: 250;" />
+            </VBox>
+        </VBox>
+
+        <!-- Customer Information -->
+        <VBox spacing="8" prefWidth="400">
+            <Label text="Customer Information:" style="-fx-font-weight: bold;" />
+            <fx:include fx:id="customerForm" source="customer-form.fxml" />
+        </VBox>
+    </HBox>
+
+    <!-- Progress and Status -->
+    <VBox spacing="8" style="-fx-padding: 10 0 0 0;">
+        <Label text="Reservation Progress:" />
+        <ProgressBar fx:id="reservationProgress" prefWidth="400" progress="0" visible="false" />
+        <ProgressIndicator fx:id="progressIndicator" visible="false" />
+        <Label fx:id="statusLabel" text="" style="-fx-font-weight: bold;" />
+    </VBox>
+</VBox>
